@@ -5,7 +5,7 @@ const enemyData = [
  // { name: "Lv.77:スロットルン【紫】", attr: "魔", sta: 15000, atk: 300, def: 4000, ability: "高揚"},
  // { name: "Lv.77:スロットルン【赤】", attr: "魔", sta: 12100, atk: 180, def: 3500, ability: "高揚"},
  // { name: "Lv.77:スロットルン", attr: "魔", sta: 10000, atk: 100, def: 3000, ability: "高揚"},
-    { name: "Lv.???:智天使", attr: "無", sta: lev => lev * 880, atk: lev => lev * 76, def: lev => lev * 76, ability: "強打", levUp: true},
+    { name: "Lv.???:智天使", attr: "無", sta: lev => lev * 1184, atk: lev => lev * 40, def: lev => lev * 68, ability: "強打", levUp: true},
     { name: "カスタム敵", custom: true },
     { name: "Lv.???:幻獣乱舞の儀【虹】", attr: "-", sta: "???", atk: "???", def: "???", ability: "-"},
     { name: "Lv.200:闇黒龍", attr: "龍", sta: 202100, atk: 9000, def: 5000, ability: "高揚"},
